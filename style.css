@@ -145,4 +145,8 @@ footer img{display:block;margin:0 auto 18px;opacity:.9}
 #contact .contact{justify-items:center;font-size:1rem}
 main section:not(.book){text-align:center}
 .events{margin:auto}
+#guestlist h3, #guestlist h3 ~ * { text-align: center; }
+#guestlist h3 ~ .btn { display: table; margin-left: auto; margin-right: auto; }
+
+
 
