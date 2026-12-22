@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rich Durban | Premium Dining in Durban</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0f0f0f;color:#fff;line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',serif}
+a{color:inherit;text-decoration:none}
+.container{max-width:1100px;margin:auto;padding:0 20px}
+header{position:fixed;top:0;left:0;right:0;z-index:99;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);border-bottom:1px solid #2a2a2a}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;max-width:1100px;margin:auto}
+.logo{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:1px}.logo span{color:#d4af37}
+.nav-links{display:flex;gap:24px;font-size:14px}.nav-links a:hover{color:#d4af37}
+.btn-gold{background:#d4af37;color:#111!important;padding:11px 20px;border-radius:999px;font-weight:600;border:none;cursor:pointer;display:inline-block}
+.hero{min-height:92vh;display:flex;align-items:center;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80') center/cover;padding-top:90px}
+.hero h1{font-size:54px;line-height:1.05}.hero h1 em{color:#d4af37;font-style:normal}
+.hero p{max-width:520px;margin:18px 0 26px;color:#ddd}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}.btn-outline{border:1px solid #fff;padding:11px 20px;border-radius:999px}
+.badges{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}.badge{border:1px solid #333;background:#1a1a1a;padding:8px 14px;border-radius:999px;font-size:13px}
+section{padding:72px 0}.section-label{color:#d4af37;letter-spacing:3px;font-size:12px;text-transform:uppercase;font-weight:600}
+h2{font-size:36px;margin:10px 0 14px}.muted{color:#bbb}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:28px}
+.card{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:18px;overflow:hidden}
+.card img{width:100%;height:200px;object-fit:cover}.card-body{padding:18px}.price{color:#d4af37;font-weight:700;margin-top:8px}
+.menu-row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px dashed #333}
+.gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:24px}.gallery img{width:100%;height:200px;object-fit:cover;border-radius:14px}
+.res-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:24px}
+.form-card,.info-card{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:20px;padding:24px}
+label{font-size:13px;color:#ccc;display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid #333;background:#0f0f0f;color:#fff;font-family:inherit}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wa-btn{width:100%;margin-top:20px;background:#25D366;color:#111;font-weight:700;padding:15px;border:none;border-radius:999px;font-size:16px;cursor:pointer}
+.note{font-size:13px;color:#999;margin-top:10px;text-align:center}
+.info-line{padding:12px 0;border-bottom:1px solid #2a2a2a}.info-line b{color:#d4af37}
+footer{border-top:1px solid #2a2a2a;padding:28px 0;text-align:center;color:#999;font-size:13px}
+@media(max-width:760px){.hero h1{font-size:38px}.grid3,.gallery,.res-wrap{grid-template-columns:1fr}.nav-links{display:none}.row2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header><nav><div class="logo">RICH <span>DURBAN</span></div><div class="nav-links"><a href="#about">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#reserve">Reservations</a></div><a class="btn-gold" href="#reserve">Book a Table</a></nav></header>
+
+<section class="hero"><div class="container">
+<p class="section-label">DURBAN • PREMIUM DINING • EST. 2025</p>
+<h1>Where Durban<br><em>Comes To Feast.</em></h1>
+<p>Bold flavours, beautiful plates, and a room made for celebrations. Steak, seafood, shisa nyama favourites — done the Rich way.</p>
+<div class="hero-btns"><a class="btn-gold" href="#reserve">Reserve a Table →</a><a class="btn-outline" href="#menu">View Menu</a></div>
+<div class="badges"><span class="badge">⭐ 4.9 Rated</span><span class="badge">📍 Durban, KZN</span><span class="badge">🕒 Open Daily 11am - 11pm</span></div>
+</div></section>
+
+<section id="about"><div class="container"><p class="section-label">ABOUT US</p><h2>Not Just Dinner. An Experience.</h2><p class="muted" style="max-width:700px">Rich Durban is for birthdays, date nights, family Sundays and big celebrations. Great food, good music, and service that makes you feel like a regular from day one.</p></div></section>
+
+<section id="menu" style="background:#141414"><div class="container"><p class="section-label">SIGNATURE MENU</p><h2>Most Loved Dishes</h2>
+<div class="grid3">
+<div class="card"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800&q=80"><div class="card-body"><h3>Rich Signature Steak</h3><p class="muted">300g sirloin, rich sauce, chips & veg</p><div class="price">R 285</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=800&q=80"><div class="card-body"><h3>Seafood Platter for 2</h3><p class="muted">Prawns, calamari, fish & mussels</p><div class="price">R 495</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80"><div class="card-body"><h3>Shisa Nyama Platter</h3><p class="muted">Boerewors, chicken, steak, pap & chakalaka</p><div class="price">R 350</div></div></div>
+</div>
+<div style="margin-top:30px">
+<div class="menu-row"><span><b>Grilled Prawns & Rice</b><br><span class="muted">Peri-peri / Garlic butter</span></span><b>R 220</b></div>
+<div class="menu-row"><span><b>Rich Lamb Chops</b><br><span class="muted">Served with pap or chips</span></span><b>R 295</b></div>
+<div class="menu-row"><span><b>Chicken & Waffles</b><br><span class="muted">Honey glaze, crispy chicken</span></span><b>R 165</b></div>
+</div></div></section>
+
+<section id="gallery"><div class="container"><p class="section-label">GALLERY</p><h2>The Vibe Inside</h2><div class="gallery">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80">
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800&q=80">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80">
+</div></div></section>
+
+<section id="reserve" style="background:#141414"><div class="container"><p class="section-label">RESERVATIONS</p><h2>Book Your Table</h2><p class="muted">Fill this in — it will open WhatsApp with everything ready to send.</p>
+<div class="res-wrap">
+<div class="form-card">
+<label>Full Name *</label><input id="name" placeholder="e.g. Snakho Ntinga">
+<div class="row2"><div><label>Cellphone *</label><input id="phone" placeholder="e.g. 068 123 4567"></div><div><label>Email</label><input id="email" placeholder="you@email.com"></div></div>
+<div class="row2"><div><label>Date *</label><input id="date" type="date"></div><div><label>Time *</label><select id="time"><option>12:00 PM</option><option>2:00 PM</option><option>4:00 PM</option><option selected>6:00 PM</option><option>8:00 PM</option><option>9:00 PM</option></select></div></div>
+<div class="row2"><div><label>Guests *</label><select id="guests"><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6 Guests</option><option>8+ Guests / Group</option></select></div><div><label>Budget</label><select id="budget"><option>R200 - R500</option><option selected>R500 - R1000</option><option>R1000 - R2000</option><option>R2000+</option></select></div></div>
+<label>Occasion / Comments</label><textarea id="notes" rows="3" placeholder="Birthday, anniversary, dietary needs..."></textarea>
+<button class="wa-btn" onclick="sendWhatsApp()">Send request on WhatsApp →</button>
+<p class="note">No payment needed now. We confirm on WhatsApp.</p>
+</div>
+<div class="info-card">
+<h3>Good To Know</h3>
+<div class="info-line"><b>📍 Location</b><br>Durban, KwaZulu-Natal</div>
+<div class="info-line"><b>🕒 Hours</b><br>Mon - Sun: 11:00 AM - 11:00 PM</div>
+<div class="info-line"><b>👔 Dress Code</b><br>Smart Casual. No vests, no slippers after 6pm.</div>
+<div class="info-line"><b>📞 Bookings</b><br>068 704 9931</div>
+<div class="info-line"><b>🎉 Groups & Events</b><br>For 8+ people, tell us in Comments — we will arrange a special setup.</div>
+<p class="muted" style="font-size:13px;margin-top:14px">Walk-ins welcome, but weekends fill up fast — booking is recommended.</p>
+</div>
+</div></div></section>
+
+<footer><div class="container"><b style="color:#fff;font-family:'Playfair Display',serif;font-size:18px">RICH DURBAN</b><br>Durban, KZN • 068 704 9931 • Open Daily 11am - 11pm<br>© 2026 Rich Durban. All rights reserved.</div></footer>
+
+<script>
+function sendWhatsApp(){
+  var name=document.getElementById('name').value.trim();
+  var phone=document.getElementById('phone').value.trim();
+  var email=document.getElementById('email').value.trim();
+  var date=document.getElementById('date').value;
+  var time=document.getElementById('time').value;
+  var guests=document.getElementById('guests').value;
+  var budget=document.getElementById('budget').value;
+  var notes=document.getElementById('notes').value.trim();
+  if(!name||!phone||!date){alert('Please fill Name, Cellphone and Date');return;}
+  var msg="Hi Rich Durban! I want to book a table:%0A%0A*Name:* "+encodeURIComponent(name)+"%0A*Phone:* "+encodeURIComponent(phone)+"%0A*Email:* "+encodeURIComponent(email)+"%0A*Date:* "+encodeURIComponent(date)+"%0A*Time:* "+encodeURIComponent(time)+"%0A*Guests:* "+encodeURIComponent(guests)+"%0A*Budget:* "+encodeURIComponent(budget)+"%0A*Notes:* "+encodeURIComponent(notes||'None');
+  window.open('https://wa.me/27687049931?text='+msg,'_blank');
+}
+</script>
+</body>
+</html>
